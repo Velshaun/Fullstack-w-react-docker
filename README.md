@@ -1,6 +1,6 @@
 San Antonio Eats
 
-A modern, containerized full-stack web app showcasing restaurants around San Antonio. Built to demonstrate real-world DevOps + full-stack skills using React, Next.js, Node/Express, PostgreSQL, and Docker.
+A modern, containerized full-stack web app showcasing restaurants around San Antonio. Built to demonstrate real-world DevOps + full-stack skills using React, Next.js, Node/Express, PostgreSQL, and Docker created in 24 hours with more features to come!
 
 Overview
 
